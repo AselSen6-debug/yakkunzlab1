@@ -1,0 +1,234 @@
+<index class="html"><!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YAKKUNZLAB</title>
+  <style>
+    :root {
+      --azuki-red: #990000;
+      --cream-bg: #fcedea;
+      --card-border: #990000;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--cream-bg);
+      color: #2e2e2e;
+    }
+
+    header {
+      background-color: #000;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 4rem 2rem 1rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      color: var(--azuki-red);
+      font-size: 2.5rem;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin: 3rem 2rem;
+    }
+
+    .feature-box {
+      background: white;
+      border: 2px solid var(--card-border);
+      border-radius: 1rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      padding: 2rem;
+      max-width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-box:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 1rem 2rem;
+      margin-top: 4rem;
+    }
+
+    .carousel {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2rem 0;
+      background-color: var(--cream-bg);
+    }
+
+    .carousel img {
+      width: 200px;
+      height: auto;
+      border-radius: 12px;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .carousel img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div><strong>YAKKUNZLAB</strong></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Roadmap</a>
+      <a href="#">FAQ</a>
+    </nav>
+  </header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YAKKUNZLAB</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fceae6; /* creamy */
+    }
+
+    .hero-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      padding: 80px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      color: #8f1d1d; /* Azuki red */
+      margin-bottom: 20px;
+    }
+
+    .slideshow-container {
+      width: 400px;
+      height: 350px;
+      position: relative;
+      flex-shrink: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .slideshow-container img {
+      position: absolute;
+      width: 100%;
+      height: 150%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .slideshow-container img.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero-row">
+    <div class="hero-text">
+      <h1 class="hero-title">Building the Future of Private DeFi</h1>
+      <p>Private by Design. Decentralized by Nature.</p>
+      <p>
+        YAKKUNZLAB represents the next evolution in decentralized finance,<br>
+        where privacy isn't an afterthought — it's the foundation.<br>
+        The infrastructure will power the future of private, decentralized finance.
+      </p>
+    </div>
+
+    <div class="slideshow-container">
+      <img class="slide active" src="images/images/Iroh.jpg.png" alt="Image 1">
+      <img class="slide" src="images/images/Roku.jpg.png" alt="Image 2">
+      <img class="slide" src="images/images/zuko.jpg.png" alt="Image 3">
+    </div>
+  </section>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showNextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+
+    setInterval(showNextSlide, 3000); // 3 seconds
+  </script>
+
+</body>
+</html>
+
+  </div>
+
+   
+  </div>
+
+  <section class="features">
+    <div class="feature-box">
+      <div style="font-size: 2rem;">🛡️</div>
+      <h2>Privacy-First Philosophy</h2>
+      <p>
+        We believe financial privacy is a fundamental right. Our advanced zk-tech ensures that your trading activity,
+        balances, and wallet interactions remain private.
+      </p>
+    </div>
+    <div class="feature-box">
+      <div style="font-size: 2rem;">👥</div>
+      <h2>Community Powered</h2>
+      <p>
+        YAKKUNZLAB is built by the community, for the community. Our governance model gives users a direct say in how the platform evolves.
+      </p>
+    </div>
+    <div class="feature-box">
+      <div style="font-size: 2rem;">🚀</div>
+      <h2>Scalable Infrastructure</h2>
+      <p>
+        Our platform is designed to scale and adapt to future advancements in blockchain privacy and speed.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 YAKKUNZLAB. All Rights Reserved.
+  </footer>
+</body>
+
+</html></index>
